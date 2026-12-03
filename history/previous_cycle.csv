@@ -1,0 +1,121 @@
+event_id,event_name,previous_status,previous_tier,recorded_cycle
+EVT-0001,Annual Spring Tech Summit,Blocked,A,2025-cycle
+EVT-0002,Ironwood Spring Jazz Showcase,At Risk,A,2025-cycle
+EVT-0003,Violet Spring Ceramics Lab,At Risk,A,2025-cycle
+EVT-0004,Northside Spring Charity Gala,At Risk,A,2025-cycle
+EVT-0005,Silverline Spring Design Expo,Ready,A,2025-cycle
+EVT-0006,Orchard Spring Film Premiere,At Risk,A,2025-cycle
+EVT-0007,Coastal Spring Research Forum,At Risk,A,2025-cycle
+EVT-0008,Eastgate Spring Symphony Night,At Risk,A,2025-cycle
+EVT-0009,Summit Spring Coding Bootcamp,At Risk,A,2025-cycle
+EVT-0010,Midtown Spring Founders Dinner,At Risk,A,2025-cycle
+EVT-0011,Golden Spring Food Expo,At Risk,A,2025-cycle
+EVT-0012,Beacon Spring Documentary Night,Blocked,A,2025-cycle
+EVT-0013,Sunset Spring Product Summit,At Risk,A,2025-cycle
+EVT-0014,Bluewater Spring Indie Live,At Risk,A,2025-cycle
+EVT-0015,Lantern Spring Bread Making,At Risk,A,2025-cycle
+EVT-0016,Harbor Spring Awards Gala,At Risk,A,2025-cycle
+EVT-0017,Cedar Spring Robotics Expo,At Risk,A,2025-cycle
+EVT-0018,Crescent Spring Short Film Showcase,Ready,A,2025-cycle
+EVT-0019,Maple Spring Leadership Retreat,At Risk,A,2025-cycle
+EVT-0020,Redstone Spring Chamber Recital,At Risk,A,2025-cycle
+EVT-0021,Annual Summer Print Studio,At Risk,B,2025-cycle
+EVT-0022,Ironwood Summer Winter Ball,At Risk,B,2025-cycle
+EVT-0023,Violet Summer Travel Expo,Blocked,A,2025-cycle
+EVT-0024,Northside Summer Outdoor Screening,At Risk,A,2025-cycle
+EVT-0025,Silverline Summer Data Symposium,At Risk,B,2025-cycle
+EVT-0026,Orchard Summer Acoustic Session,At Risk,A,2025-cycle
+EVT-0027,Coastal Summer Improv Clinic,At Risk,A,2025-cycle
+EVT-0028,Eastgate Summer Patron Evening,At Risk,A,2025-cycle
+EVT-0029,Summit Summer Craft Expo,At Risk,B,2025-cycle
+EVT-0030,Midtown Summer Retro Screening,At Risk,B,2025-cycle
+EVT-0031,Golden Summer Tech Summit,At Risk,A,2025-cycle
+EVT-0032,Beacon Summer Jazz Showcase,At Risk,A,2025-cycle
+EVT-0033,Sunset Summer Ceramics Lab,At Risk,A,2025-cycle
+EVT-0034,Bluewater Summer Charity Gala,Blocked,A,2025-cycle
+EVT-0035,Lantern Summer Design Expo,Ready,A,2025-cycle
+EVT-0036,Harbor Summer Film Premiere,At Risk,A,2025-cycle
+EVT-0037,Cedar Summer Research Forum,At Risk,B,2025-cycle
+EVT-0038,Crescent Summer Symphony Night,Ready,A,2025-cycle
+EVT-0039,Maple Summer Coding Bootcamp,At Risk,A,2025-cycle
+EVT-0040,Redstone Summer Founders Dinner,At Risk,A,2025-cycle
+EVT-0041,Annual Autumn Food Expo,At Risk,A,2025-cycle
+EVT-0042,Ironwood Autumn Documentary Night,At Risk,A,2025-cycle
+EVT-0043,Violet Autumn Product Summit,At Risk,A,2025-cycle
+EVT-0044,Northside Autumn Indie Live,At Risk,B,2025-cycle
+EVT-0045,Silverline Autumn Bread Making,Blocked,B,2025-cycle
+EVT-0046,Orchard Autumn Awards Gala,At Risk,A,2025-cycle
+EVT-0047,Coastal Autumn Robotics Expo,At Risk,A,2025-cycle
+EVT-0048,Eastgate Autumn Short Film Showcase,Ready,A,2025-cycle
+EVT-0049,Summit Autumn Leadership Retreat,At Risk,A,2025-cycle
+EVT-0050,Midtown Autumn Chamber Recital,At Risk,A,2025-cycle
+EVT-0051,Golden Autumn Print Studio,At Risk,B,2025-cycle
+EVT-0052,Beacon Autumn Winter Ball,At Risk,B,2025-cycle
+EVT-0053,Sunset Autumn Travel Expo,Ready,B,2025-cycle
+EVT-0054,Bluewater Autumn Outdoor Screening,At Risk,B,2025-cycle
+EVT-0055,Lantern Autumn Data Symposium,At Risk,B,2025-cycle
+EVT-0056,Harbor Autumn Acoustic Session,Blocked,B,2025-cycle
+EVT-0057,Cedar Autumn Improv Clinic,At Risk,B,2025-cycle
+EVT-0058,Crescent Autumn Patron Evening,At Risk,B,2025-cycle
+EVT-0059,Maple Autumn Craft Expo,At Risk,B,2025-cycle
+EVT-0060,Redstone Autumn Retro Screening,At Risk,B,2025-cycle
+EVT-0061,Annual Winter Tech Summit,At Risk,B,2025-cycle
+EVT-0062,Ironwood Winter Jazz Showcase,At Risk,B,2025-cycle
+EVT-0063,Violet Winter Ceramics Lab,At Risk,B,2025-cycle
+EVT-0064,Northside Winter Charity Gala,At Risk,B,2025-cycle
+EVT-0065,Silverline Winter Design Expo,Ready,B,2025-cycle
+EVT-0066,Orchard Winter Film Premiere,At Risk,B,2025-cycle
+EVT-0067,Coastal Winter Research Forum,Blocked,B,2025-cycle
+EVT-0068,Eastgate Winter Symphony Night,Ready,B,2025-cycle
+EVT-0069,Summit Winter Coding Bootcamp,At Risk,B,2025-cycle
+EVT-0070,Midtown Winter Founders Dinner,At Risk,B,2025-cycle
+EVT-0071,Golden Winter Food Expo,At Risk,B,2025-cycle
+EVT-0072,Beacon Winter Documentary Night,At Risk,B,2025-cycle
+EVT-0073,Sunset Winter Product Summit,At Risk,B,2025-cycle
+EVT-0074,Bluewater Winter Indie Live,At Risk,B,2025-cycle
+EVT-0075,Lantern Winter Bread Making,At Risk,B,2025-cycle
+EVT-0076,Harbor Winter Awards Gala,At Risk,B,2025-cycle
+EVT-0077,Cedar Winter Robotics Expo,At Risk,B,2025-cycle
+EVT-0078,Crescent Winter Short Film Showcase,Blocked,B,2025-cycle
+EVT-0079,Maple Winter Leadership Retreat,At Risk,B,2025-cycle
+EVT-0080,Redstone Winter Chamber Recital,At Risk,B,2025-cycle
+EVT-0081,Annual Twilight Print Studio,At Risk,C,2025-cycle
+EVT-0082,Ironwood Twilight Winter Ball,At Risk,C,2025-cycle
+EVT-0083,Violet Twilight Travel Expo,Ready,C,2025-cycle
+EVT-0084,Northside Twilight Outdoor Screening,At Risk,C,2025-cycle
+EVT-0085,Silverline Twilight Data Symposium,At Risk,C,2025-cycle
+EVT-0086,Orchard Twilight Acoustic Session,At Risk,C,2025-cycle
+EVT-0087,Coastal Twilight Improv Clinic,At Risk,C,2025-cycle
+EVT-0088,Eastgate Twilight Patron Evening,At Risk,C,2025-cycle
+EVT-0089,Summit Twilight Craft Expo,Blocked,C,2025-cycle
+EVT-0090,Midtown Twilight Retro Screening,At Risk,C,2025-cycle
+EVT-0091,Golden Twilight Tech Summit,At Risk,C,2025-cycle
+EVT-0092,Beacon Twilight Jazz Showcase,At Risk,C,2025-cycle
+EVT-0093,Sunset Twilight Ceramics Lab,At Risk,C,2025-cycle
+EVT-0094,Bluewater Twilight Charity Gala,At Risk,C,2025-cycle
+EVT-0095,Lantern Twilight Design Expo,Ready,C,2025-cycle
+EVT-0096,Harbor Twilight Film Premiere,At Risk,C,2025-cycle
+EVT-0097,Cedar Twilight Research Forum,At Risk,C,2025-cycle
+EVT-0098,Crescent Twilight Symphony Night,Ready,C,2025-cycle
+EVT-0099,Maple Twilight Coding Bootcamp,At Risk,C,2025-cycle
+EVT-0100,Redstone Twilight Founders Dinner,Blocked,C,2025-cycle
+EVT-0101,Annual Midweek Food Expo,At Risk,C,2025-cycle
+EVT-0102,Ironwood Midweek Documentary Night,At Risk,C,2025-cycle
+EVT-0103,Violet Midweek Product Summit,At Risk,C,2025-cycle
+EVT-0104,Northside Midweek Indie Live,At Risk,C,2025-cycle
+EVT-0105,Silverline Midweek Bread Making,At Risk,C,2025-cycle
+EVT-0106,Orchard Midweek Awards Gala,At Risk,C,2025-cycle
+EVT-0107,Coastal Midweek Robotics Expo,At Risk,C,2025-cycle
+EVT-0108,Eastgate Midweek Short Film Showcase,Ready,C,2025-cycle
+EVT-0109,Summit Midweek Leadership Retreat,At Risk,C,2025-cycle
+EVT-0110,Midtown Midweek Chamber Recital,At Risk,C,2025-cycle
+EVT-0111,Golden Midweek Print Studio,Blocked,C,2025-cycle
+EVT-0112,Beacon Midweek Winter Ball,At Risk,C,2025-cycle
+EVT-0113,Sunset Midweek Travel Expo,At Risk,C,2025-cycle
+EVT-0114,Bluewater Midweek Outdoor Screening,At Risk,C,2025-cycle
+EVT-0115,Lantern Midweek Data Symposium,At Risk,C,2025-cycle
+EVT-0116,Harbor Midweek Acoustic Session,At Risk,C,2025-cycle
+EVT-0117,Cedar Midweek Improv Clinic,At Risk,C,2025-cycle
+EVT-0118,Crescent Midweek Patron Evening,At Risk,C,2025-cycle
+EVT-0119,Maple Midweek Craft Expo,At Risk,C,2025-cycle
+EVT-0120,Redstone Midweek Retro Screening,At Risk,C,2025-cycle

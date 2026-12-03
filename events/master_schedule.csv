@@ -1,0 +1,121 @@
+event_id,event_name,venue,category,expected_attendees,setup_days_required,setup_days_available,vendor_confirmed,permit_status
+EVT-0001,Annual Spring Tech Summit,Grand Atrium,Conference,800,2,5,no,denied
+EVT-0002,Ironwood Spring Jazz Showcase,Maple Convention Center,Concert,837,3,7,yes,approved
+EVT-0003,Violet Spring Ceramics Lab,Civic Forum,Workshop,874,4,9,yes,approved
+EVT-0004,Northside Spring Charity Gala,Botanic Glasshouse,Gala,911,5,7,no,approved
+EVT-0005,Silverline Spring Design Expo,Harbor Hall,Expo,948,6,12,yes,approved
+EVT-0006,Orchard Spring Film Premiere,Old Mill Theater,Screening,985,2,3,yes,approved
+EVT-0007,Coastal Spring Research Forum,Union Depot,Conference,1022,3,6,no,approved
+EVT-0008,Eastgate Spring Symphony Night,Riverside Pavilion,Concert,1059,4,9,yes,pending
+EVT-0009,Summit Spring Coding Bootcamp,Skyline Rooftop,Workshop,1096,5,9,yes,approved
+EVT-0010,Midtown Spring Founders Dinner,Lakeside Arena,Gala,1133,6,8,no,approved
+EVT-0011,Golden Spring Food Expo,Grand Atrium,Expo,1170,2,5,yes,approved
+EVT-0012,Beacon Spring Documentary Night,Maple Convention Center,Screening,1207,3,7,yes,denied
+EVT-0013,Sunset Spring Product Summit,Civic Forum,Conference,1244,4,9,no,approved
+EVT-0014,Bluewater Spring Indie Live,Botanic Glasshouse,Concert,1281,5,7,yes,approved
+EVT-0015,Lantern Spring Bread Making,Harbor Hall,Workshop,1318,6,12,yes,pending
+EVT-0016,Harbor Spring Awards Gala,Old Mill Theater,Gala,1355,2,3,no,approved
+EVT-0017,Cedar Spring Robotics Expo,Union Depot,Expo,1392,3,6,yes,approved
+EVT-0018,Crescent Spring Short Film Showcase,Riverside Pavilion,Screening,1429,4,9,yes,approved
+EVT-0019,Maple Spring Leadership Retreat,Skyline Rooftop,Conference,1466,5,9,no,approved
+EVT-0020,Redstone Spring Chamber Recital,Lakeside Arena,Concert,1503,6,8,yes,approved
+EVT-0021,Annual Summer Print Studio,Grand Atrium,Workshop,400,2,5,yes,approved
+EVT-0022,Ironwood Summer Winter Ball,Maple Convention Center,Gala,401,3,7,no,pending
+EVT-0023,Violet Summer Travel Expo,Civic Forum,Expo,799,4,9,yes,denied
+EVT-0024,Northside Summer Outdoor Screening,Botanic Glasshouse,Screening,500,5,7,yes,approved
+EVT-0025,Silverline Summer Data Symposium,Harbor Hall,Conference,499,6,12,no,approved
+EVT-0026,Orchard Summer Acoustic Session,Old Mill Theater,Concert,665,2,3,yes,approved
+EVT-0027,Coastal Summer Improv Clinic,Union Depot,Workshop,718,3,6,yes,approved
+EVT-0028,Eastgate Summer Patron Evening,Riverside Pavilion,Gala,771,4,9,no,approved
+EVT-0029,Summit Summer Craft Expo,Skyline Rooftop,Expo,424,5,9,yes,pending
+EVT-0030,Midtown Summer Retro Screening,Lakeside Arena,Screening,477,6,8,yes,approved
+EVT-0031,Golden Summer Tech Summit,Grand Atrium,Conference,530,2,5,no,approved
+EVT-0032,Beacon Summer Jazz Showcase,Maple Convention Center,Concert,583,3,7,yes,approved
+EVT-0033,Sunset Summer Ceramics Lab,Civic Forum,Workshop,636,4,9,yes,approved
+EVT-0034,Bluewater Summer Charity Gala,Botanic Glasshouse,Gala,689,5,7,no,denied
+EVT-0035,Lantern Summer Design Expo,Harbor Hall,Expo,742,6,12,yes,approved
+EVT-0036,Harbor Summer Film Premiere,Old Mill Theater,Screening,795,2,3,yes,pending
+EVT-0037,Cedar Summer Research Forum,Union Depot,Conference,448,3,6,no,approved
+EVT-0038,Crescent Summer Symphony Night,Riverside Pavilion,Concert,501,4,9,yes,approved
+EVT-0039,Maple Summer Coding Bootcamp,Skyline Rooftop,Workshop,554,5,9,yes,approved
+EVT-0040,Redstone Summer Founders Dinner,Lakeside Arena,Gala,607,6,8,no,approved
+EVT-0041,Annual Autumn Food Expo,Grand Atrium,Expo,660,2,5,yes,approved
+EVT-0042,Ironwood Autumn Documentary Night,Maple Convention Center,Screening,713,3,7,yes,approved
+EVT-0043,Violet Autumn Product Summit,Civic Forum,Conference,766,4,9,no,pending
+EVT-0044,Northside Autumn Indie Live,Botanic Glasshouse,Concert,419,5,7,yes,approved
+EVT-0045,Silverline Autumn Bread Making,Harbor Hall,Workshop,472,6,12,yes,denied
+EVT-0046,Orchard Autumn Awards Gala,Old Mill Theater,Gala,525,2,3,no,approved
+EVT-0047,Coastal Autumn Robotics Expo,Union Depot,Expo,578,3,6,yes,approved
+EVT-0048,Eastgate Autumn Short Film Showcase,Riverside Pavilion,Screening,631,4,9,yes,approved
+EVT-0049,Summit Autumn Leadership Retreat,Skyline Rooftop,Conference,684,5,9,no,approved
+EVT-0050,Midtown Autumn Chamber Recital,Lakeside Arena,Concert,737,6,8,yes,pending
+EVT-0051,Golden Autumn Print Studio,Grand Atrium,Workshop,250,2,5,yes,approved
+EVT-0052,Beacon Autumn Winter Ball,Maple Convention Center,Gala,251,3,7,no,approved
+EVT-0053,Sunset Autumn Travel Expo,Civic Forum,Expo,399,4,9,yes,approved
+EVT-0054,Bluewater Autumn Outdoor Screening,Botanic Glasshouse,Screening,337,5,7,yes,approved
+EVT-0055,Lantern Autumn Data Symposium,Harbor Hall,Conference,366,6,12,no,approved
+EVT-0056,Harbor Autumn Acoustic Session,Old Mill Theater,Concert,395,2,3,yes,denied
+EVT-0057,Cedar Autumn Improv Clinic,Union Depot,Workshop,274,3,6,yes,pending
+EVT-0058,Crescent Autumn Patron Evening,Riverside Pavilion,Gala,303,4,9,no,approved
+EVT-0059,Maple Autumn Craft Expo,Skyline Rooftop,Expo,332,5,9,yes,approved
+EVT-0060,Redstone Autumn Retro Screening,Lakeside Arena,Screening,361,6,8,yes,approved
+EVT-0061,Annual Winter Tech Summit,Grand Atrium,Conference,390,2,5,no,approved
+EVT-0062,Ironwood Winter Jazz Showcase,Maple Convention Center,Concert,269,3,7,yes,approved
+EVT-0063,Violet Winter Ceramics Lab,Civic Forum,Workshop,298,4,9,yes,approved
+EVT-0064,Northside Winter Charity Gala,Botanic Glasshouse,Gala,327,5,7,no,pending
+EVT-0065,Silverline Winter Design Expo,Harbor Hall,Expo,356,6,12,yes,approved
+EVT-0066,Orchard Winter Film Premiere,Old Mill Theater,Screening,385,2,3,yes,approved
+EVT-0067,Coastal Winter Research Forum,Union Depot,Conference,264,3,6,no,denied
+EVT-0068,Eastgate Winter Symphony Night,Riverside Pavilion,Concert,293,4,9,yes,approved
+EVT-0069,Summit Winter Coding Bootcamp,Skyline Rooftop,Workshop,322,5,9,yes,approved
+EVT-0070,Midtown Winter Founders Dinner,Lakeside Arena,Gala,351,6,8,no,approved
+EVT-0071,Golden Winter Food Expo,Grand Atrium,Expo,380,2,5,yes,pending
+EVT-0072,Beacon Winter Documentary Night,Maple Convention Center,Screening,259,3,7,yes,approved
+EVT-0073,Sunset Winter Product Summit,Civic Forum,Conference,288,4,9,no,approved
+EVT-0074,Bluewater Winter Indie Live,Botanic Glasshouse,Concert,317,5,7,yes,approved
+EVT-0075,Lantern Winter Bread Making,Harbor Hall,Workshop,346,6,12,yes,approved
+EVT-0076,Harbor Winter Awards Gala,Old Mill Theater,Gala,375,2,3,no,approved
+EVT-0077,Cedar Winter Robotics Expo,Union Depot,Expo,254,3,6,yes,approved
+EVT-0078,Crescent Winter Short Film Showcase,Riverside Pavilion,Screening,283,4,9,yes,denied
+EVT-0079,Maple Winter Leadership Retreat,Skyline Rooftop,Conference,312,5,9,no,approved
+EVT-0080,Redstone Winter Chamber Recital,Lakeside Arena,Concert,341,6,8,yes,approved
+EVT-0081,Annual Twilight Print Studio,Grand Atrium,Workshop,249,2,5,yes,approved
+EVT-0082,Ironwood Twilight Winter Ball,Maple Convention Center,Gala,37,3,7,no,approved
+EVT-0083,Violet Twilight Travel Expo,Civic Forum,Expo,54,4,9,yes,approved
+EVT-0084,Northside Twilight Outdoor Screening,Botanic Glasshouse,Screening,71,5,7,yes,approved
+EVT-0085,Silverline Twilight Data Symposium,Harbor Hall,Conference,88,6,12,no,pending
+EVT-0086,Orchard Twilight Acoustic Session,Old Mill Theater,Concert,105,2,3,yes,approved
+EVT-0087,Coastal Twilight Improv Clinic,Union Depot,Workshop,122,3,6,yes,approved
+EVT-0088,Eastgate Twilight Patron Evening,Riverside Pavilion,Gala,139,4,9,no,approved
+EVT-0089,Summit Twilight Craft Expo,Skyline Rooftop,Expo,156,5,9,yes,denied
+EVT-0090,Midtown Twilight Retro Screening,Lakeside Arena,Screening,173,6,8,yes,approved
+EVT-0091,Golden Twilight Tech Summit,Grand Atrium,Conference,190,2,5,no,approved
+EVT-0092,Beacon Twilight Jazz Showcase,Maple Convention Center,Concert,207,3,7,yes,pending
+EVT-0093,Sunset Twilight Ceramics Lab,Civic Forum,Workshop,224,4,9,yes,approved
+EVT-0094,Bluewater Twilight Charity Gala,Botanic Glasshouse,Gala,241,5,7,no,approved
+EVT-0095,Lantern Twilight Design Expo,Harbor Hall,Expo,28,6,12,yes,approved
+EVT-0096,Harbor Twilight Film Premiere,Old Mill Theater,Screening,45,2,3,yes,approved
+EVT-0097,Cedar Twilight Research Forum,Union Depot,Conference,62,3,6,no,approved
+EVT-0098,Crescent Twilight Symphony Night,Riverside Pavilion,Concert,79,4,9,yes,approved
+EVT-0099,Maple Twilight Coding Bootcamp,Skyline Rooftop,Workshop,96,5,9,yes,pending
+EVT-0100,Redstone Twilight Founders Dinner,Lakeside Arena,Gala,113,6,8,no,denied
+EVT-0101,Annual Midweek Food Expo,Grand Atrium,Expo,130,2,5,yes,approved
+EVT-0102,Ironwood Midweek Documentary Night,Maple Convention Center,Screening,147,3,7,yes,approved
+EVT-0103,Violet Midweek Product Summit,Civic Forum,Conference,164,4,9,no,approved
+EVT-0104,Northside Midweek Indie Live,Botanic Glasshouse,Concert,181,5,7,yes,approved
+EVT-0105,Silverline Midweek Bread Making,Harbor Hall,Workshop,198,6,12,yes,approved
+EVT-0106,Orchard Midweek Awards Gala,Old Mill Theater,Gala,215,2,3,no,pending
+EVT-0107,Coastal Midweek Robotics Expo,Union Depot,Expo,232,3,6,yes,approved
+EVT-0108,Eastgate Midweek Short Film Showcase,Riverside Pavilion,Screening,249,4,9,yes,approved
+EVT-0109,Summit Midweek Leadership Retreat,Skyline Rooftop,Conference,36,5,9,no,approved
+EVT-0110,Midtown Midweek Chamber Recital,Lakeside Arena,Concert,53,6,8,yes,approved
+EVT-0111,Golden Midweek Print Studio,Grand Atrium,Workshop,70,2,5,yes,denied
+EVT-0112,Beacon Midweek Winter Ball,Maple Convention Center,Gala,87,3,7,no,approved
+EVT-0113,Sunset Midweek Travel Expo,Civic Forum,Expo,104,4,9,yes,pending
+EVT-0114,Bluewater Midweek Outdoor Screening,Botanic Glasshouse,Screening,121,5,7,yes,approved
+EVT-0115,Lantern Midweek Data Symposium,Harbor Hall,Conference,138,6,12,no,approved
+EVT-0116,Harbor Midweek Acoustic Session,Old Mill Theater,Concert,155,2,3,yes,approved
+EVT-0117,Cedar Midweek Improv Clinic,Union Depot,Workshop,172,3,6,yes,approved
+EVT-0118,Crescent Midweek Patron Evening,Riverside Pavilion,Gala,189,4,9,no,approved
+EVT-0119,Maple Midweek Craft Expo,Skyline Rooftop,Expo,206,5,9,yes,approved
+EVT-0120,Redstone Midweek Retro Screening,Lakeside Arena,Screening,223,6,8,yes,pending
